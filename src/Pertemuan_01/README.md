@@ -8,7 +8,7 @@ Pada pertemuan ini dipelajari konsep dasar PBO, perbedaan antara pemrograman pro
 
 ## ✨ Tujuan Pembelajaran
 
-Setelah mempelajari materi pada pertemuan ini, diharapkan mahasiswa mampu:
+Setelah mempelajari materi pada pertemuan ini, diharapkan mahasiswa mampu :
 
 1. Memahami konsep Pemrograman Berorientasi Objek.
 2. Mendeskripsikan prinsip dasar Pemrograman Berorientasi Objek.
@@ -91,7 +91,7 @@ Java Source Code (.java)
 Operating System (Multiplatform)
 ```
 
-### Istilah Dasar OOP pada Java
+### 6. Istilah Dasar OOP pada Java
 
 * **Object :** Entitas yang memiliki keadaan ( *state* ), perilaku ( *behaviour* ), dan identitas yang dirumuskan dalam suatu lingkup masalah dengan baik.
 * ****Class**** : *Blueprint* dari sebuah objek atau cetakan untuk membuat objek.
@@ -99,7 +99,7 @@ Operating System (Multiplatform)
 * **Method :** Aksi-aksi dan perilaku yang bisa dilakukan oleh suatu objek.
 * **Constructor :** Tipe khusus dari method yang digunakan untuk membuat dan menginisialisasi sebuah objek baru.
 
-## 6. Karakteristik & Fitur Pemrograman Berorientasi Objek
+## 7. Karakteristik & Fitur Pemrograman Berorientasi Objek
 
 ## Karakteristik PBO :
 
@@ -118,9 +118,9 @@ Operating System (Multiplatform)
 4. Information Hiding: Dapat menyembunyikan detail internal yang tidak perlu diketahui bagian lain.
 5. Modular: Objek merupakan entitas yang independen sehingga kode mudah dikelola.
 
-## 7. Contoh Program Sederhana Java
+## 8. Contoh Program Sederhana Java
 
- Contoh struktur program dasar Java menggunakan System.out.println():
+ Contoh struktur program dasar Java menggunakan System.out.println() :
 
 ```Java
 package Pertemuan_01;
@@ -141,25 +141,23 @@ Hallo Pemrograman Berorientasi Objek
 
 ## 📝 Task & Quiz Pertemuan 01
 
-## ⚙️ Task — Instalasi Environment Java
+## 1. Task — Instalasi Environment Java
 
 Menyiapkan lingkungan pengembangan Java (JDK) serta IDE (NetBeans / Visual Studio Code) untuk menulis, mengompilasi, dan menjalankan program Java.
 
-## 💡 Quiz — Program Perhitungan Geometri Sederhana
+## 2. Quiz — Program Perhitungan Geometri Sederhana
 
 Membuat program Java sederhana untuk menghitung:
 
 1. **Soal A — Luas Segitiga :**
 
-	`Luas = panjang × lebar`
+   `Luas = panjang × lebar`
+2. **Soal B — Luas Persegi Panjang :**
 
-1. **Soal B — Luas Persegi Panjang :**
-
-	`Luas = panjang × lebar`
-
+   `Luas = panjang × lebar`
 3. **Soal C — Keliling Lingkaran :**
 
-	`Keliling = 2 × π × r`
+   `Keliling = 2 × π × r`
 
 ## 🗂️ Struktur File
 
@@ -172,6 +170,6 @@ Pertemuan_01/
  └── Week 1 - Intro to Object Oriented Programming.pptx
 ```
 
-## ✅ Kesimpulan
+## 📚 Kesimpulan
 
 Pada pertemuan pertama telah dipelajari fondasi  **Pemrograman Berorientasi Objek (PBO)** , mulai dari perbedaan paradigma prosedural dan OOP, hubungan antara *Class* sebagai cetak biru dan *Object* sebagai wujud nyatanya, empat prinsip utama OOP ( *Encapsulation, Abstraction, Polymorphism, Inheritance* ), istilah dasar OOP di Java, hingga struktur dasar program Java pertama.
