@@ -143,7 +143,6 @@ Membangun fondasi awal **Sistem Reservasi Studio Pilates** menggunakan fungsi da
 ```Java
 Pertemuan_04/
  ├── Laporan/
- ├── Quiz/
  ├── Task/
  ├── README.md
  └── Week 4 - Function and Parameter.pptx

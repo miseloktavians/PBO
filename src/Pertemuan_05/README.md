@@ -87,7 +87,6 @@ Mengembangkan **Sistem Reservasi Studio Pilates** dengan menambahkan array untuk
 ```Java
 Pertemuan_05/
  ├── Laporan/
- ├── Quiz/
  ├── Task/
  └── README.md
 ```
