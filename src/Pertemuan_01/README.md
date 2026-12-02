@@ -1,5 +1,11 @@
 # Pertemuan 01 — Introduction to Object Oriented Programming
 
+<p>
+  <img src="https://img.shields.io/badge/Topic-OOP_Fundamentals-9B2C66?style=flat-square" alt="Topic" />
+  <img src="https://img.shields.io/badge/Focus-Class_%26_Object-E07A5F?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Java-25_LTS-3D405B?style=flat-square" alt="Java" />
+</p>
+
 ## 📖 Deskripsi
 
 Pertemuan pertama membahas pengenalan **Pemrograman Berorientasi Objek (PBO)** atau *Object Oriented Programming (OOP)* pada mata kuliah **Pemrograman Berorientasi Objek (CSF308)**.

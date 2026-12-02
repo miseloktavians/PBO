@@ -1,5 +1,11 @@
 # Pertemuan 02 — Data Type, Variable, Expression, and Assignment
 
+<p>
+  <img src="https://img.shields.io/badge/Topic-Data_Types_%26_Variables-9B2C66?style=flat-square" alt="Topic" />
+  <img src="https://img.shields.io/badge/Focus-Operators_%26_Casting-E07A5F?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Java-25_LTS-3D405B?style=flat-square" alt="Java" />
+</p>
+
 ## 📖 Deskripsi
 
 Pertemuan kedua membahas elemen-elemen dasar pembentuk kode program dalam bahasa **Java** pada mata kuliah **Pemrograman Berorientasi Objek (CSF308)**, yaitu **tipe data (*data type*)**, **variabel (*variable*)**, **ekspresi (*expression*)**, dan **penugasan (*assignment*)**.

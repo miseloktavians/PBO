@@ -1,5 +1,11 @@
 # Pertemuan 03 — Control Statement
 
+<p>
+  <img src="https://img.shields.io/badge/Topic-Control_Statements-9B2C66?style=flat-square" alt="Topic" />
+  <img src="https://img.shields.io/badge/Focus-Branching_%26_Loops-E07A5F?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Java-25_LTS-3D405B?style=flat-square" alt="Java" />
+</p>
+
 ## 📖 Deskripsi
 
 Pertemuan ketiga membahas struktur kendali alur program (**Control Statement**) dalam bahasa pemrograman **Java** pada mata kuliah **Pemrograman Berorientasi Objek (CSF308)**.
